@@ -11,11 +11,11 @@
 
   button.href = releaseUrl;
   if (isAndroid) {
-    message.textContent = "Android device detected — the APK download is ready.";
+    message.textContent = "Android device detected — open the Hoor web app.";
     androidSteps.hidden = false;
     button.classList.add("download-ready");
   } else {
-    message.textContent = "You are viewing Hoor on a non-Android device.";
+    message.textContent = "Open the Hoor web app on this device.";
     desktopNote.hidden = false;
   }
   document.getElementById("year").textContent = String(new Date().getFullYear());

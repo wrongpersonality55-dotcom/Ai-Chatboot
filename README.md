@@ -4,7 +4,7 @@ A static, responsive landing page for GitHub Pages or Vercel. It has no build st
 
 ## Configure the APK download
 
-Edit `config.js` and set `releaseUrl` to the exact APK asset URL in your GitHub Release. The default URL is intentionally a placeholder. The button opens the configured release page; it does not fabricate or build an APK.
+Edit `config.js` and set `releaseUrl` to the exact APK asset URL in your GitHub Release. The current `config.js` URL is `https://wrongpersonality55-dotcom.github.io/ai-chatapp/`, which is a GitHub Pages-style web app URL, not a direct `.apk` asset URL. The landing-page button therefore says **Open Hoor** and opens that web app. To offer APK installation, replace `releaseUrl` with the direct `.apk` asset URL from a GitHub Release; then update the button copy and Android install guidance accordingly. This package does not build an APK.
 
 ## Publish an APK without the Play Store
 

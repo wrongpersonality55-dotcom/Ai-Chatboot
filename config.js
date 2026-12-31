@@ -1,4 +1,4 @@
-/* Set this to the exact APK asset URL in your GitHub Release. */
+/* This URL opens the hosted Hoor web app. It is not a direct .apk file URL. */
 window.HOOR_CONFIG = {
-  releaseUrl: "https://github.com/YOUR_USERNAME/YOUR_REPOSITORY/releases/latest"
+  releaseUrl: "https://wrongpersonality55-dotcom.github.io/ai-chatapp/"
 };
