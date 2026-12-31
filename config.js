@@ -1,4 +1,6 @@
-/* This URL opens the hosted Hoor web app. It is not a direct .apk file URL. */
+/* Direct APK download for Hoor v1.0.0 (GitHub Release asset). */
 window.HOOR_CONFIG = {
-  releaseUrl: "https://wrongpersonality55-dotcom.github.io/ai-chatapp/"
+  releaseUrl: "https://github.com/wrongpersonality55-dotcom/ai-chatapp/releases/download/v1.0.0/app-debug.apk",
+  version: "1.0.0",
+  apkFileName: "hoor-v1.0.0.apk"
 };
